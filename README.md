@@ -24,7 +24,7 @@ A secure file signing and verification tool built in Go, using Ed25519 signature
 ### Build from Source
 
 ```bash
-git clone https://github.com/mdokic062/aos-sign.git
+git clone https://github.com/mateod062/aos-sign.git
 cd aos-sign
 go build -o aos-sign ./cmd/aos-sign
 ```

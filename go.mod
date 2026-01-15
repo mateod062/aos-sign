@@ -1,4 +1,4 @@
-module github.com/aos-sign/aos-sign
+module github.com/mateod062/aos-sign
 
 go 1.25.6
 

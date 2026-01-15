@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/aos-sign/aos-sign/internal/crypto"
+	"github.com/mateod062/aos-sign/internal/crypto"
 )
 
 const (

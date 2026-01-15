@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/aos-sign/aos-sign/internal/cli"
+	"github.com/mateod062/aos-sign/internal/cli"
 )
 
 func main() {
